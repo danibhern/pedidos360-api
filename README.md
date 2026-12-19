@@ -25,7 +25,7 @@ de gestión de pedidos en la nube:
 | **[pedidos360-frontend](https://github.com/danibhern/pedidos360-frontend)** | 🖥️ Frontend — SPA React que consume esta API |
 | **[pedidos360-api](https://github.com/danibhern/pedidos360-api)** | ⚙️ **Este repo** — API REST (Lambda + DynamoDB) |
 | **[pedidos360-kafka](https://github.com/danibhern/pedidos360-kafka)** | 📨 Mensajería — Eventos asíncronos (Kafka + SNS/SQS) |
-| **[pedidos360-entra-id-starter](https://github.com/danibhern/pedidos360-entra-id-starter)** | 🚀 Starter kit con MSAL + API Gateway (archivado) |
+| `pedidos360-entra-id-starter` | 🚀 Plantilla interna privada con MSAL + API Gateway (uso interno, no pública) |
 
 ### Flujo de la API
 
